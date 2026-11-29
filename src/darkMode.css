@@ -1,0 +1,709 @@
+
+/* =========================================
+   SKILLBARTER - GLOBAL DARK MODE
+   Does not change the original light theme.
+========================================= */
+
+html[data-theme="dark"],
+html[data-theme="dark"] body,
+html[data-theme="dark"] #root {
+  background: #171827;
+  color: #f5f5ff;
+  min-height: 100%;
+}
+
+/* =========================================
+   1. LANDING PAGE
+========================================= */
+
+html[data-theme="dark"] .top-bar {
+  background: #222437;
+  border-bottom-color: #35374b;
+}
+
+html[data-theme="dark"] .Main-C,
+html[data-theme="dark"] .user-sec {
+  background: #1d2032;
+}
+
+html[data-theme="dark"] .mini-para,
+html[data-theme="dark"] .lower-p,
+html[data-theme="dark"] .l-para,
+html[data-theme="dark"] .user-h,
+html[data-theme="dark"] .user-para,
+html[data-theme="dark"] .u-name {
+  color: #d0d1e0;
+}
+
+html[data-theme="dark"] .users,
+html[data-theme="dark"] .secure,
+html[data-theme="dark"] .trending,
+html[data-theme="dark"] .opinder,
+html[data-theme="dark"] .shubhdeep,
+html[data-theme="dark"] .himanshu {
+  background: #292c42;
+  color: #f5f5ff;
+  border: 1px solid #383b52;
+}
+
+html[data-theme="dark"] .l-head,
+html[data-theme="dark"] .opinder h3,
+html[data-theme="dark"] .shubhdeep h3,
+html[data-theme="dark"] .himanshu h3 {
+  color: #f5f5ff;
+}
+
+html[data-theme="dark"] .explore {
+  background: #292c42;
+  color: #d9ccff;
+  border-color: #8652f6;
+}
+
+html[data-theme="dark"] .explore:hover {
+  background: #383b52;
+}
+
+html[data-theme="dark"] .Lg {
+  color: #c4c5d5;
+}
+
+html[data-theme="dark"] .Lg:hover {
+  color: white;
+}
+
+html[data-theme="dark"] .Footer {
+  background: #11121f;
+}
+
+/* =========================================
+   2. DASHBOARD
+========================================= */
+
+html[data-theme="dark"] .Dash-container {
+  background: #171827;
+  color: #f5f5ff;
+}
+
+html[data-theme="dark"] .dash-nav,
+html[data-theme="dark"] .verticle-nav {
+  background: #222437;
+  border-color: #35374b;
+}
+
+html[data-theme="dark"] .dash-icon,
+html[data-theme="dark"] .dash-icon > a:not(.user-dash),
+html[data-theme="dark"] .dashboard-logout {
+  color: #c4c5d5;
+}
+
+html[data-theme="dark"] .vert-ichead {
+  color: #c4c5d5;
+}
+
+html[data-theme="dark"] .vert-ichead:hover {
+  background: #303047;
+  color: #c5aaff;
+}
+
+html[data-theme="dark"] .Dash-content {
+  background: #171827;
+}
+
+html[data-theme="dark"] .page-heading h1,
+html[data-theme="dark"] .activity-heading h3,
+html[data-theme="dark"] .stat-card h2,
+html[data-theme="dark"] .activity-empty h4 {
+  color: #f5f5ff;
+}
+
+html[data-theme="dark"] .page-heading p,
+html[data-theme="dark"] .stat-card > p,
+html[data-theme="dark"] .activity-details p,
+html[data-theme="dark"] .activity-details span,
+html[data-theme="dark"] .activity-item small,
+html[data-theme="dark"] .dashboard-message,
+html[data-theme="dark"] .activity-empty {
+  color: #b5b7ca;
+}
+
+html[data-theme="dark"] .stat-card,
+html[data-theme="dark"] .activity-card {
+  background: #222437;
+  border-color: #35374b;
+}
+
+html[data-theme="dark"] .activity-item {
+  border-bottom-color: #383b52;
+}
+
+html[data-theme="dark"] .activity-details strong {
+  color: #f5f5ff;
+}
+
+/* =========================================
+   3. DISCOVER
+========================================= */
+
+html[data-theme="dark"] .discover-container {
+  background: #171827;
+  color: #f5f5ff;
+}
+
+html[data-theme="dark"] .discover-navbar,
+html[data-theme="dark"] .discover-sidebar {
+  background: #222437;
+  border-color: #35374b;
+}
+
+html[data-theme="dark"] .discover-nav-right,
+html[data-theme="dark"] .discover-nav-right > a:not(.nav-user),
+html[data-theme="dark"] .discover-icon-button,
+html[data-theme="dark"] .discover-menu {
+  color: #c4c5d5;
+}
+
+html[data-theme="dark"] .discover-menu:hover {
+  background: #303047;
+  color: #c5aaff;
+}
+
+html[data-theme="dark"] .discover-main {
+  background: #171827;
+}
+
+html[data-theme="dark"] .discover-heading h1,
+html[data-theme="dark"] .discover-user-info h3,
+html[data-theme="dark"] .discover-modal h2,
+html[data-theme="dark"] .modal-bio h4,
+html[data-theme="dark"] .no-users h3 {
+  color: #f5f5ff;
+}
+
+html[data-theme="dark"] .discover-heading p,
+html[data-theme="dark"] .user-location,
+html[data-theme="dark"] .user-skills h4,
+html[data-theme="dark"] .skill-tags small,
+html[data-theme="dark"] .modal-location,
+html[data-theme="dark"] .modal-bio p,
+html[data-theme="dark"] .discover-results-count {
+  color: #b5b7ca;
+}
+
+html[data-theme="dark"] .discover-filter-box,
+html[data-theme="dark"] .discover-user-card,
+html[data-theme="dark"] .discover-message,
+html[data-theme="dark"] .no-users,
+html[data-theme="dark"] .discover-modal {
+  background: #222437;
+  border-color: #35374b;
+  color: #f5f5ff;
+}
+
+html[data-theme="dark"] .discover-search {
+  background: #292c42;
+  border-color: #454860;
+}
+
+html[data-theme="dark"] .discover-search input,
+html[data-theme="dark"] .discover-filter-row select {
+  color: #f5f5ff;
+  background: #292c42;
+  border-color: #454860;
+}
+
+html[data-theme="dark"] .discover-search input::placeholder {
+  color: #a5a7bb;
+}
+
+html[data-theme="dark"] .wanted-tags span {
+  background: #383b52;
+  color: #d0d1e0;
+}
+
+html[data-theme="dark"] .modal-close {
+  background: #383b52;
+  color: #f5f5ff;
+}
+
+/* =========================================
+   4. MY REQUESTS
+========================================= */
+
+html[data-theme="dark"] .request-container {
+  background: #171827;
+  color: #f5f5ff;
+}
+
+html[data-theme="dark"] .request-navbar,
+html[data-theme="dark"] .request-sidebar {
+  background: #222437;
+  border-color: #35374b;
+}
+
+html[data-theme="dark"] .request-nav-right,
+html[data-theme="dark"] .request-nav-right a,
+html[data-theme="dark"] .request-menu {
+  color: #c4c5d5;
+}
+
+html[data-theme="dark"] .request-menu:hover {
+  background: #303047;
+  color: #c5aaff;
+}
+
+html[data-theme="dark"] .request-main {
+  background: #171827;
+}
+
+html[data-theme="dark"] .request-heading h1,
+html[data-theme="dark"] .request-person h3,
+html[data-theme="dark"] .request-empty h3 {
+  color: #f5f5ff;
+}
+
+html[data-theme="dark"] .request-heading p,
+html[data-theme="dark"] .request-person p,
+html[data-theme="dark"] .request-message,
+html[data-theme="dark"] .request-empty,
+html[data-theme="dark"] .request-waiting {
+  color: #b5b7ca;
+}
+
+html[data-theme="dark"] .request-panel,
+html[data-theme="dark"] .request-card {
+  background: #222437;
+  border-color: #35374b;
+}
+
+html[data-theme="dark"] .request-tabs {
+  border-bottom-color: #35374b;
+}
+
+html[data-theme="dark"] .request-tabs button {
+  background: #222437;
+  color: #b5b7ca;
+}
+
+html[data-theme="dark"] .request-tabs button:hover {
+  background: #303047;
+}
+
+html[data-theme="dark"] .request-tabs button span,
+html[data-theme="dark"] .request-skills span:last-child {
+  background: #383b52;
+  color: #d0d1e0;
+}
+
+html[data-theme="dark"] .request-waiting {
+  background: #292c42;
+}
+
+html[data-theme="dark"] .decline-btn {
+  background: #292c42;
+}
+
+/* =========================================
+   5. PROFILE
+========================================= */
+
+html[data-theme="dark"] .profile-container {
+  background: #171827;
+  color: #f5f5ff;
+}
+
+html[data-theme="dark"] .profile-navbar,
+html[data-theme="dark"] .profile-sidebar {
+  background: #222437;
+  border-color: #35374b;
+}
+
+html[data-theme="dark"] .profile-nav-right,
+html[data-theme="dark"] .profile-nav-right a,
+html[data-theme="dark"] .profile-menu {
+  color: #c4c5d5;
+}
+
+html[data-theme="dark"] .profile-menu:hover {
+  background: #303047;
+  color: #c5aaff;
+}
+
+html[data-theme="dark"] .profile-header-card,
+html[data-theme="dark"] .profile-skill-card,
+html[data-theme="dark"] .profile-reviews {
+  background: #222437;
+  border-color: #35374b;
+}
+
+html[data-theme="dark"] .profile-information > h2,
+html[data-theme="dark"] .profile-stat h3,
+html[data-theme="dark"] .profile-skill-card h3,
+html[data-theme="dark"] .profile-reviews > h3 {
+  color: #f5f5ff;
+}
+
+html[data-theme="dark"] .profile-meta,
+html[data-theme="dark"] .profile-rating,
+html[data-theme="dark"] .profile-bio,
+html[data-theme="dark"] .profile-rating span,
+html[data-theme="dark"] .profile-review-note {
+  color: #b5b7ca;
+}
+
+html[data-theme="dark"] .profile-stat {
+  background: #292c42;
+}
+
+html[data-theme="dark"] .profile-stat p {
+  color: #b5b7ca;
+}
+
+html[data-theme="dark"] .profile-tags.wanted span {
+  background: #383b52;
+  color: #d0d1e0;
+}
+
+html[data-theme="dark"] .profile-edit-fields label {
+  color: #e0e1ee;
+}
+
+html[data-theme="dark"] .profile-edit-fields input,
+html[data-theme="dark"] .profile-edit-fields textarea {
+  background: #292c42;
+  color: #ffffff;
+  border-color: #454860;
+}
+
+html[data-theme="dark"] .profile-no-reviews {
+  background: #292c42;
+  color: #b5b7ca;
+}
+
+html[data-theme="dark"] .profile-status {
+  background: #171827;
+  color: #f5f5ff;
+}
+
+/* =========================================
+   6. MESSAGES
+========================================= */
+
+html[data-theme="dark"] .messages-container {
+  background: #171827;
+  color: #f5f5ff;
+}
+
+html[data-theme="dark"] .messages-navbar,
+html[data-theme="dark"] .messages-sidebar,
+html[data-theme="dark"] .conversation-list,
+html[data-theme="dark"] .chat-header,
+html[data-theme="dark"] .chat-input-area {
+  background: #222437;
+  border-color: #35374b;
+}
+
+html[data-theme="dark"] .messages-nav-right,
+html[data-theme="dark"] .messages-nav-right a,
+html[data-theme="dark"] .messages-menu {
+  color: #c4c5d5;
+}
+
+html[data-theme="dark"] .messages-menu:hover {
+  background: #303047;
+  color: #c5aaff;
+}
+
+html[data-theme="dark"] .conversation-search {
+  border-bottom-color: #35374b;
+  color: #b5b7ca;
+}
+
+html[data-theme="dark"] .conversation-search input {
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .conversation-item {
+  border-bottom-color: #35374b;
+}
+
+html[data-theme="dark"] .conversation-item:hover,
+html[data-theme="dark"] .conversation-active {
+  background: #303047;
+}
+
+html[data-theme="dark"] .conversation-info h4,
+html[data-theme="dark"] .chat-header h3 {
+  color: #f5f5ff;
+}
+
+html[data-theme="dark"] .conversation-info p,
+html[data-theme="dark"] .conversation-meta small,
+html[data-theme="dark"] .chat-header p,
+html[data-theme="dark"] .chat-message-content small {
+  color: #b5b7ca;
+}
+
+html[data-theme="dark"] .chat-window,
+html[data-theme="dark"] .chat-body {
+  background: #171827;
+}
+
+html[data-theme="dark"] .message-bubble {
+  background: #292c42;
+  color: #f5f5ff;
+  border-color: #454860;
+}
+
+html[data-theme="dark"] .my-message .message-bubble {
+  background: linear-gradient(to right, #6864f2, #a657f6);
+  color: white;
+}
+
+html[data-theme="dark"] .chat-input-area input {
+  background: #292c42;
+  color: #ffffff;
+  border-color: #454860;
+}
+
+html[data-theme="dark"] .messages-empty,
+html[data-theme="dark"] .messages-empty p {
+  color: #b5b7ca;
+}
+
+html[data-theme="dark"] .messages-empty h3 {
+  color: #f5f5ff;
+}
+
+/* =========================================
+   7. SETTINGS
+========================================= */
+
+html[data-theme="dark"] .setting-container {
+  background: #171827;
+  color: #f5f5ff;
+}
+
+html[data-theme="dark"] .setting-navbar,
+html[data-theme="dark"] .setting-sidebar,
+html[data-theme="dark"] .setting-card {
+  background: #222437;
+  border-color: #35374b;
+}
+
+html[data-theme="dark"] .setting-nav-right,
+html[data-theme="dark"] .setting-nav-right > a:not(.setting-user),
+html[data-theme="dark"] .setting-menu {
+  color: #c4c5d5;
+}
+
+html[data-theme="dark"] .setting-menu:hover {
+  background: #303047;
+  color: #c5aaff;
+}
+
+html[data-theme="dark"] .setting-heading h1,
+html[data-theme="dark"] .setting-card-header h3,
+html[data-theme="dark"] .setting-field label,
+html[data-theme="dark"] .setting-option h4 {
+  color: #f5f5ff;
+}
+
+html[data-theme="dark"] .setting-heading p,
+html[data-theme="dark"] .setting-card-header p,
+html[data-theme="dark"] .setting-option p {
+  color: #b5b7ca;
+}
+
+html[data-theme="dark"] .setting-card-header {
+  border-bottom-color: #35374b;
+}
+
+html[data-theme="dark"] .setting-field input,
+html[data-theme="dark"] .setting-field textarea {
+  background: #292c42;
+  border-color: #454860;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .setting-field input::placeholder,
+html[data-theme="dark"] .setting-field textarea::placeholder {
+  color: #a5a7bb;
+}
+
+html[data-theme="dark"] .setting-options {
+  color: #f5f5ff;
+}
+
+html[data-theme="dark"] .setting-logout {
+  background: #303349;
+  border-color: #454860;
+  color: #f5f5ff;
+}
+
+/* =========================================
+   SHARED ELEMENTS
+========================================= */
+
+html[data-theme="dark"] .dashboard-logout:hover,
+html[data-theme="dark"] .profile-logout:hover,
+html[data-theme="dark"] .messages-logout:hover,
+html[data-theme="dark"] .request-logout:hover {
+  background: #393047;
+}
+
+html[data-theme="dark"] .setting-container,
+html[data-theme="dark"] .Dash-container,
+html[data-theme="dark"] .discover-container,
+html[data-theme="dark"] .request-container,
+html[data-theme="dark"] .profile-container,
+html[data-theme="dark"] .messages-container {
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+/* =========================================
+   8. SIGNUP PAGE
+========================================= */
+
+html[data-theme="dark"] .Sign-container {
+  background: #171827;
+  color: #f5f5ff;
+}
+
+html[data-theme="dark"] .Sign-div {
+  background: #222437;
+  color: #f5f5ff;
+  border: 1px solid #35374b;
+  box-shadow: 0 8px 25px #00000030;
+}
+
+html[data-theme="dark"] .sign-uname,
+html[data-theme="dark"] .sign-uemail,
+html[data-theme="dark"] .sign-upass,
+html[data-theme="dark"] .signnew-pass {
+  background: #292c42;
+  border-color: #454860;
+}
+
+html[data-theme="dark"] .sign-input {
+  background: transparent;
+  color: white;
+}
+
+html[data-theme="dark"] .sign-input::placeholder {
+  color: #a5a7bb;
+}
+
+html[data-theme="dark"] .sign-icon {
+  color: #a5a7bb;
+}
+
+html[data-theme="dark"] .sign-label {
+  color: #e0e1ee;
+}
+
+html[data-theme="dark"] .sign-check {
+  color: #d0d1e0;
+}
+
+html[data-theme="dark"] .sign-extra span {
+  color: #a5a7bb;
+}
+
+html[data-theme="dark"] .sign-extra hr {
+  background: #454860;
+}
+
+html[data-theme="dark"] .sign-social-btn {
+  background: #292c42;
+  color: #f5f5ff;
+  border-color: #454860;
+}
+
+html[data-theme="dark"] .sign-social-btn:hover {
+  border-color: #8652f6;
+}
+
+/* =========================================
+   9. LOGIN PAGE
+========================================= */
+
+html[data-theme="dark"] .background {
+  background: #171827;
+  color: #f5f5ff;
+}
+
+html[data-theme="dark"] .form {
+  background: #222437;
+  color: #f5f5ff;
+  border: 1px solid #35374b;
+  box-shadow: 0 8px 25px #00000030;
+}
+
+html[data-theme="dark"] .login-Start,
+html[data-theme="dark"] .label-box,
+html[data-theme="dark"] .label-box1,
+html[data-theme="dark"] .check-forg,
+html[data-theme="dark"] .check,
+html[data-theme="dark"] .t-box,
+html[data-theme="dark"] .forg {
+  color: #e0e1ee;
+}
+
+html[data-theme="dark"] .form-head,
+html[data-theme="dark"] .form-pass {
+  background: #292c42;
+  border-color: #454860;
+}
+
+html[data-theme="dark"] .input-n,
+html[data-theme="dark"] .pass-l {
+  background: transparent;
+  color: white;
+}
+
+html[data-theme="dark"] .input-n::placeholder,
+html[data-theme="dark"] .pass-l::placeholder {
+  color: #a5a7bb;
+}
+
+html[data-theme="dark"] .Mail-l,
+html[data-theme="dark"] .lock-l {
+  color: #a5a7bb;
+}
+
+html[data-theme="dark"] .continue span {
+  color: #a5a7bb;
+}
+
+html[data-theme="dark"] .continue hr {
+  background: #454860;
+}
+
+html[data-theme="dark"] .social-btn {
+  background: #292c42;
+  color: #f5f5ff;
+  border-color: #454860;
+}
+
+html[data-theme="dark"] .social-btn:hover {
+  border-color: #8652f6;
+}
+
+/* =========================================
+   10. SHARED LOGIN/SIGNUP INPUT FIXES
+========================================= */
+
+html[data-theme="dark"] .Sign-div input,
+html[data-theme="dark"] .form input {
+  color: white;
+}
+
+html[data-theme="dark"] .Sign-div input:focus,
+html[data-theme="dark"] .form input:focus {
+  outline: none;
+}
+
+html[data-theme="dark"] .Sign-div input::placeholder,
+html[data-theme="dark"] .form input::placeholder {
+  color: #a5a7bb;
+}

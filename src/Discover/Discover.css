@@ -1,0 +1,900 @@
+
+/* =========================
+   GLOBAL
+========================= */
+
+.discover-container {
+  min-height: 100vh;
+  background: #f8f9ff;
+  color: #24263a;
+  font-family: Arial, sans-serif;
+}
+
+.discover-container * {
+  box-sizing: border-box;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.discover-navbar {
+  height: 64px;
+  background: white;
+  border-bottom: 1px solid #eceef5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.discover-brand,
+.discover-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.discover-brand h3 {
+  color: #8652f6;
+  font-size: 19px;
+}
+
+.brand-logo,
+.nav-user {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: linear-gradient(to right, #6864f2, #a657f6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.discover-nav-right {
+  gap: 22px;
+  color: #77798a;
+}
+
+.discover-nav-right > a:not(.nav-user) {
+  text-decoration: none;
+  color: #77798a;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.discover-nav-right > a:hover {
+  color: #8652f6;
+}
+
+.discover-nav-right svg {
+  cursor: pointer;
+}
+
+.discover-icon-button {
+  border: none;
+  background: transparent;
+  color: #77798a;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.discover-logout {
+  border: none;
+  background: #f3efff;
+  color: #8055f5;
+  padding: 9px 13px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.discover-logout:hover {
+  background: #8055f5;
+  color: white;
+}
+
+/* =========================
+   MAIN LAYOUT
+========================= */
+
+.discover-layout {
+  display: flex;
+  min-height: calc(100vh - 64px);
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.discover-sidebar {
+  width: 230px;
+  flex-shrink: 0;
+  background: white;
+  border-right: 1px solid #eceef5;
+  padding: 20px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.discover-menu {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 14px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #747687;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.discover-menu:hover {
+  background: #f3efff;
+  color: #8055f5;
+}
+
+.discover-menu.selected {
+  color: white;
+  background: linear-gradient(to right, #6864f2, #a64ef5);
+  box-shadow: 0 5px 12px #a657f640;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.discover-main {
+  flex: 1;
+  min-width: 0;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 28px 32px;
+}
+
+.discover-heading {
+  margin-bottom: 24px;
+}
+
+.discover-heading h1 {
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.discover-heading p {
+  font-size: 14px;
+  color: #858797;
+}
+
+/* =========================
+   SEARCH AND FILTERS
+========================= */
+
+.discover-filter-box {
+  padding: 18px;
+  background: white;
+  border: 1px solid #eff0f6;
+  border-radius: 14px;
+  box-shadow: 0 5px 10px #25254512;
+  margin-bottom: 25px;
+}
+
+.discover-filter-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 13px;
+}
+
+.discover-search {
+  min-width: 0;
+  height: 43px;
+  background: #f7f9fc;
+  border: 1px solid #e9edf5;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  color: #9a9dac;
+}
+
+.discover-search input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding-left: 10px;
+  font-size: 13px;
+  color: #33364a;
+}
+
+.discover-search input::placeholder {
+  color: #9a9dac;
+}
+
+.discover-filter-row select {
+  width: 100%;
+  height: 43px;
+  padding: 0 12px;
+  background: #f7f9fc;
+  border: 1px solid #e9edf5;
+  border-radius: 10px;
+  color: #3f4254;
+  outline: none;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.discover-filter-row select:focus,
+.discover-search:focus-within {
+  border-color: #8652f6;
+}
+
+.discover-results-count {
+  margin-top: 13px;
+  font-size: 12px;
+  color: #858797;
+}
+
+/* =========================
+   USER GRID
+========================= */
+
+.discover-user-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+.discover-user-card {
+  min-width: 0;
+  background: white;
+  border: 1px solid #eff0f6;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 5px 10px #25254512;
+  position: relative;
+  transition: 0.3s;
+}
+
+.discover-user-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 18px #25254518;
+}
+
+/* =========================
+   USER CARD COVER
+========================= */
+
+.user-card-cover {
+  height: 75px;
+  background: linear-gradient(to right, #6864f2, #a657f6);
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 9px 12px;
+}
+
+.availability {
+  background: #ffffff;
+  color: #8055f5;
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+/* =========================
+   USER AVATAR
+========================= */
+
+.discover-avatar {
+  position: absolute;
+  top: 52px;
+  left: 17px;
+  width: 58px;
+  height: 58px;
+  border: 3px solid white;
+  border-radius: 13px;
+  background: linear-gradient(to right, #6864f2, #a657f6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 4px 8px #00000020;
+}
+
+/* =========================
+   USER INFORMATION
+========================= */
+
+.discover-user-info {
+  padding: 43px 17px 17px;
+}
+
+.discover-user-info h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #24263a;
+  overflow-wrap: anywhere;
+}
+
+.user-location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  margin-bottom: 13px;
+  color: #858797;
+}
+
+.user-skills {
+  margin-top: 16px;
+}
+
+.user-skills h4 {
+  font-size: 13px;
+  color: #77798a;
+  margin-bottom: 9px;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.skill-tags span {
+  padding: 6px 9px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.skill-tags small {
+  color: #999baa;
+  font-size: 12px;
+}
+
+.offered-tags span {
+  background: #f2edff;
+  color: #7164f7;
+}
+
+.wanted-tags span {
+  background: #f0f2f7;
+  color: #697080;
+}
+
+/* =========================
+   VIEW PROFILE BUTTON
+========================= */
+
+.view-profile-btn {
+  width: 100%;
+  margin-top: 18px;
+  min-height: 39px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(to right, #6864f2, #a657f6);
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.view-profile-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* =========================
+   LOADING AND EMPTY STATES
+========================= */
+
+.discover-message,
+.no-users {
+  grid-column: 1 / -1;
+  min-height: 220px;
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+  color: #858797;
+  background: white;
+  border: 1px solid #eff0f6;
+  border-radius: 14px;
+}
+
+.loading-icon {
+  color: #8652f6;
+  animation: discover-spin 1s linear infinite;
+}
+
+@keyframes discover-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.no-users h3 {
+  color: #303348;
+  font-size: 17px;
+}
+
+.no-users p {
+  font-size: 13px;
+}
+
+.no-users button {
+  background: #8055f5;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* =========================
+   PROFILE MODAL
+========================= */
+
+.discover-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: #17172a99;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.discover-modal {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: white;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 15px 45px #00000030;
+}
+
+.modal-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 35px;
+  height: 35px;
+  border: none;
+  border-radius: 50%;
+  background: #f1eff8;
+  color: #737586;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.modal-close:hover {
+  background: #e8e0ff;
+  color: #8055f5;
+}
+
+.modal-avatar {
+  width: 65px;
+  height: 65px;
+  margin-bottom: 15px;
+  border-radius: 15px;
+  background: linear-gradient(to right, #6864f2, #a657f6);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.discover-modal h2 {
+  font-size: 21px;
+  color: #24263a;
+  margin-bottom: 9px;
+}
+
+.modal-location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #858797;
+  font-size: 13px;
+}
+
+.modal-bio {
+  margin-top: 22px;
+}
+
+.modal-bio h4 {
+  font-size: 14px;
+  color: #303348;
+  margin-bottom: 10px;
+}
+
+.modal-bio p {
+  font-size: 13px;
+  color: #77798a;
+  line-height: 1.6;
+}
+
+.discover-modal .view-profile-btn {
+  margin-top: 25px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 1100px) {
+  .discover-user-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .discover-sidebar {
+    width: 210px;
+  }
+
+  .discover-main {
+    padding: 25px 22px;
+  }
+}
+
+@media (max-width: 700px) {
+  .discover-navbar {
+    padding: 0 15px;
+  }
+
+  .discover-layout {
+    flex-direction: column;
+  }
+
+  .discover-sidebar {
+    width: 100%;
+    flex-direction: row;
+    overflow-x: auto;
+    padding: 10px;
+    border-right: none;
+    border-bottom: 1px solid #eceef5;
+  }
+
+  .discover-menu {
+    flex-shrink: 0;
+    padding: 11px;
+    font-size: 12px;
+  }
+
+  .discover-main {
+    padding: 22px 15px;
+  }
+
+  .discover-filter-row {
+    grid-template-columns: 1fr;
+  }
+
+  .discover-user-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .discover-nav-right {
+    gap: 12px;
+  }
+
+  .discover-nav-right > a:not(.nav-user) {
+    display: none;
+  }
+
+  .discover-logout {
+    padding: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .discover-user-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .discover-brand h3 {
+    font-size: 16px;
+  }
+
+  .brand-logo {
+    width: 34px;
+    height: 34px;
+  }
+
+  .discover-modal {
+    padding: 23px;
+  }
+}
+
+/* =========================================
+   SKILLBARTER - CONNECT / REQUEST FORM
+========================================= */
+
+.connect-section {
+  width: 100%;
+  margin-top: 25px;
+  padding: 20px;
+
+  background: #f7f5ff;
+  border: 1px solid #e5defb;
+  border-radius: 15px;
+}
+
+.connect-section h3 {
+  color: #29234a;
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.connect-section > p {
+  color: #77718c;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+/* Request form */
+
+.connect-section form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.connect-section label {
+  display: block;
+  color: #39334f;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 7px;
+}
+
+/* Skill dropdowns */
+
+.connect-section select {
+  width: 100%;
+  min-height: 43px;
+  padding: 10px 12px;
+
+  background: #ffffff;
+  color: #39334f;
+
+  border: 1px solid #ded9ef;
+  border-radius: 9px;
+
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.connect-section select:focus {
+  border-color: #8652f6;
+  box-shadow: 0 0 0 3px #8652f61a;
+}
+
+/* Personal message */
+
+.connect-section textarea {
+  width: 100%;
+  min-height: 90px;
+  padding: 12px;
+
+  background: #ffffff;
+  color: #39334f;
+
+  border: 1px solid #ded9ef;
+  border-radius: 9px;
+
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+
+  outline: none;
+  resize: vertical;
+  transition: border-color 0.2s ease;
+}
+
+.connect-section textarea:focus {
+  border-color: #8652f6;
+  box-shadow: 0 0 0 3px #8652f61a;
+}
+
+.connect-section textarea::placeholder {
+  color: #a5a1b3;
+}
+
+/* Send request button */
+
+.connect-submit-btn {
+  width: 100%;
+  min-height: 44px;
+  margin-top: 10px;
+  padding: 10px 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  background: linear-gradient(to right, #6864f2, #a657f6);
+  color: #ffffff;
+
+  border: none;
+  border-radius: 10px;
+
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.connect-submit-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px #8652f640;
+}
+
+.connect-submit-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Success and error feedback */
+
+.request-feedback {
+  width: 100%;
+  padding: 11px;
+  margin-top: 8px;
+
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.request-feedback.success {
+  background: #e7f8ed;
+  border: 1px solid #b9e8c8;
+  color: #18743b;
+}
+
+.request-feedback.error {
+  background: #fff0f0;
+  border: 1px solid #ffd0d0;
+  color: #b42318;
+}
+
+/* Helpful hints */
+
+.connect-hint {
+  color: #a04444;
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+  margin-top: 7px;
+}
+
+/* =========================================
+   MODAL IMPROVEMENTS
+========================================= */
+
+.discover-modal {
+  max-height: 88vh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #c7b4f5 #f5f2fc;
+}
+
+.discover-modal::-webkit-scrollbar {
+  width: 6px;
+}
+
+.discover-modal::-webkit-scrollbar-track {
+  background: #f5f2fc;
+  border-radius: 10px;
+}
+
+.discover-modal::-webkit-scrollbar-thumb {
+  background: #c7b4f5;
+  border-radius: 10px;
+}
+
+/* Keep close button accessible */
+
+.modal-close {
+  z-index: 5;
+}
+
+/* =========================================
+   CONNECT BUTTON RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 600px) {
+  .connect-section {
+    padding: 15px;
+    margin-top: 20px;
+  }
+
+  .connect-section h3 {
+    font-size: 17px;
+  }
+
+  .connect-section > p {
+    font-size: 12px;
+  }
+
+  .connect-section select,
+  .connect-section textarea {
+    font-size: 13px;
+  }
+
+  .connect-submit-btn {
+    font-size: 13px;
+  }
+
+  .discover-modal-overlay {
+    align-items: flex-start;
+    padding: 15px 10px;
+  }
+
+  .discover-modal {
+    max-height: 92vh;
+    padding: 23px 17px;
+    margin: auto 0;
+  }
+}
+
+@media (max-width: 380px) {
+  .connect-section {
+    padding: 12px;
+  }
+
+  .connect-section h3 {
+    font-size: 16px;
+  }
+
+  .connect-submit-btn {
+    font-size: 12px;
+  }
+}
+

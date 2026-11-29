@@ -1,0 +1,677 @@
+
+/* =====================================
+   MAIN CONTAINER
+===================================== */
+
+.request-container {
+  min-height: 100vh;
+  background: #f8f9ff;
+  font-family: Arial, sans-serif;
+  color: #25263a;
+}
+
+/* =====================================
+   NAVBAR
+===================================== */
+
+.request-navbar {
+  min-height: 55px;
+  background: white;
+  border-bottom: 1px solid #eceef5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.request-brand,
+.request-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.request-brand h3 {
+  color: #8652f6;
+  font-size: 15px;
+}
+
+.request-logo,
+.request-user {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: linear-gradient(to right, #6864f2, #a657f6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.request-nav-right {
+  gap: 22px;
+  color: #77798a;
+}
+
+.request-nav-right a {
+  text-decoration: none;
+  color: #77798a;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.request-nav-right a:hover {
+  color: #8652f6;
+}
+
+/* Logout button */
+
+.request-logout {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #eceef5;
+  background: white;
+  color: #77798a;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.request-logout:hover {
+  background: #fff0f0;
+  color: #e04444;
+  border-color: #ffcaca;
+}
+
+/* =====================================
+   PAGE LAYOUT
+===================================== */
+
+.request-layout {
+  display: flex;
+  min-height: calc(100vh - 55px);
+}
+
+/* =====================================
+   SIDEBAR
+===================================== */
+
+.request-sidebar {
+  width: 210px;
+  flex-shrink: 0;
+  background: white;
+  border-right: 1px solid #eceef5;
+  padding: 15px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.request-menu {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  color: #747687;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.request-menu:hover {
+  background: #f3efff;
+  color: #8055f5;
+}
+
+.request-menu.selected {
+  color: white;
+  background: linear-gradient(to right, #6864f2, #a64ef5);
+  box-shadow: 0 5px 12px #a657f640;
+}
+
+/* =====================================
+   MAIN CONTENT
+===================================== */
+
+.request-main {
+  flex: 1;
+  min-width: 0;
+  padding: 25px 30px;
+}
+
+.request-heading {
+  margin: 0 auto 25px;
+  max-width: 790px;
+}
+
+.request-heading h1 {
+  font-size: 23px;
+  margin: 0 0 7px;
+}
+
+.request-heading p {
+  font-size: 13px;
+  color: #858797;
+  margin: 0;
+}
+
+/* =====================================
+   REQUEST PANEL
+===================================== */
+
+.request-panel {
+  max-width: 790px;
+  margin: auto;
+  background: white;
+  border: 1px solid #eff0f6;
+  border-radius: 14px;
+  box-shadow: 0 5px 10px #25254512;
+  overflow: hidden;
+}
+
+/* =====================================
+   TABS
+===================================== */
+
+.request-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-bottom: 1px solid #eceef5;
+}
+
+.request-tabs button {
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: white;
+  padding: 17px 5px;
+  color: #858797;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.request-tabs button:hover {
+  color: #7164f7;
+  background: #faf9ff;
+}
+
+.request-tabs button span {
+  margin-left: 6px;
+  background: #f0f2f7;
+  border-radius: 20px;
+  padding: 3px 7px;
+  font-size: 11px;
+}
+
+.request-tabs button.tab-active {
+  color: #7164f7;
+  border-bottom-color: #7164f7;
+}
+
+.request-tabs button.tab-active span {
+  color: white;
+  background: #7164f7;
+}
+
+/* =====================================
+   REQUEST LIST
+===================================== */
+
+.request-list {
+  padding: 18px;
+}
+
+/* =====================================
+   REQUEST CARD
+===================================== */
+
+.request-card {
+  display: flex;
+  gap: 13px;
+  border: 1px solid #eceef5;
+  border-radius: 13px;
+  padding: 19px;
+  margin-bottom: 12px;
+  transition: 0.2s;
+  background: white;
+}
+
+.request-card:last-child {
+  margin-bottom: 0;
+}
+
+.request-card:hover {
+  border-color: #dcd3ff;
+  box-shadow: 0 4px 12px #8652f610;
+}
+
+/* =====================================
+   USER AVATAR
+===================================== */
+
+.request-avatar {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  background: linear-gradient(to right, #6864f2, #a657f6);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* =====================================
+   REQUEST CONTENT
+===================================== */
+
+.request-card-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.request-person {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.request-person h3 {
+  font-size: 14px;
+  margin: 0;
+  color: #303348;
+}
+
+.request-person p {
+  color: #858797;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* =====================================
+   REQUEST STATUS
+===================================== */
+
+.request-status {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  float: right;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 9px;
+  border-radius: 20px;
+}
+
+.request-status.pending {
+  color: #a16a00;
+  background: #fff5dc;
+}
+
+.request-status.accepted {
+  color: #008b59;
+  background: #e6fff4;
+}
+
+.request-status.declined {
+  color: #e04444;
+  background: #fff0f0;
+}
+
+.request-status.completed {
+  color: #7164f7;
+  background: #f1edff;
+}
+
+/* =====================================
+   SKILLS
+===================================== */
+
+.request-skills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.request-skills span {
+  background: #f1edff;
+  color: #7164f7;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.request-skills span:last-child {
+  background: #f0f2f7;
+  color: #707384;
+}
+
+.request-skills b {
+  color: #a1a3ae;
+}
+
+/* =====================================
+   MESSAGE
+===================================== */
+
+.request-message {
+  color: #67697a;
+  font-size: 13px;
+  margin: 10px 0 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* =====================================
+   ACTION BUTTONS
+===================================== */
+
+.request-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.request-actions button {
+  flex: 1;
+  min-height: 37px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  transition: 0.2s;
+}
+
+.accept-btn {
+  background: linear-gradient(to right, #6864f2, #a657f6);
+  color: white;
+  border: none;
+}
+
+.accept-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px #8652f640;
+}
+
+.decline-btn {
+  background: white;
+  color: #fa4141;
+  border: 1px solid #fa4141;
+}
+
+.decline-btn:hover:not(:disabled) {
+  background: #fff0f0;
+}
+
+.request-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* =====================================
+   WAITING MESSAGE
+===================================== */
+
+.request-waiting {
+  color: #858797;
+  font-size: 12px;
+  background: #f8f9ff;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+
+/* =====================================
+   LOADING
+===================================== */
+
+.request-loader {
+  animation: request-spin 1s linear infinite;
+  color: #8652f6;
+}
+
+@keyframes request-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =====================================
+   SUCCESS AND ERROR ALERTS
+===================================== */
+
+.request-alert {
+  padding: 12px 15px;
+  border-radius: 9px;
+  margin-bottom: 15px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.request-alert.error {
+  background: #fff0f0;
+  color: #d93636;
+  border: 1px solid #ffd2d2;
+}
+
+.request-alert.success {
+  background: #e9fff5;
+  color: #008b59;
+  border: 1px solid #c6f4df;
+}
+
+/* =====================================
+   EMPTY STATE
+===================================== */
+
+.request-empty {
+  padding: 55px 15px;
+  text-align: center;
+  color: #858797;
+}
+
+.request-empty h3 {
+  margin: 12px 0 7px;
+  color: #303348;
+  font-size: 16px;
+}
+
+.request-empty p {
+  font-size: 13px;
+  line-height: 1.5;
+  max-width: 400px;
+  margin: 0 auto 15px;
+}
+
+.request-empty a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 16px;
+  background: linear-gradient(to right, #6864f2, #a657f6);
+  border-radius: 9px;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.request-empty a:hover {
+  box-shadow: 0 4px 10px #8652f640;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+  .request-sidebar {
+    width: 180px;
+  }
+
+  .request-main {
+    padding: 22px 18px;
+  }
+
+  .request-nav-right {
+    gap: 12px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 700px) {
+  .request-navbar {
+    padding: 10px 14px;
+    min-height: 55px;
+    gap: 10px;
+  }
+
+  .request-brand {
+    gap: 8px;
+  }
+
+  .request-brand h3 {
+    font-size: 13px;
+  }
+
+  .request-nav-right {
+    gap: 10px;
+  }
+
+  .request-nav-right a {
+    display: none;
+  }
+
+  .request-logout {
+    padding: 7px 9px;
+    font-size: 11px;
+  }
+
+  .request-layout {
+    flex-direction: column;
+  }
+
+  .request-sidebar {
+    width: 100%;
+    box-sizing: border-box;
+    flex-direction: row;
+    overflow-x: auto;
+    padding: 9px;
+    border-right: none;
+    border-bottom: 1px solid #eceef5;
+    gap: 5px;
+  }
+
+  .request-menu {
+    flex-shrink: 0;
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .request-main {
+    padding: 20px 12px;
+  }
+
+  .request-heading {
+    margin-bottom: 18px;
+  }
+
+  .request-heading h1 {
+    font-size: 21px;
+  }
+
+  .request-list {
+    padding: 10px;
+  }
+
+  .request-card {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .request-avatar {
+    width: 37px;
+    height: 37px;
+    font-size: 11px;
+  }
+
+  .request-tabs button {
+    font-size: 11px;
+    padding: 14px 2px;
+  }
+
+  .request-tabs button span {
+    margin-left: 2px;
+    padding: 2px 5px;
+    font-size: 10px;
+  }
+
+  .request-status {
+    font-size: 10px;
+    padding: 4px 7px;
+  }
+
+  .request-actions {
+    flex-wrap: wrap;
+  }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 400px) {
+  .request-tabs button {
+    font-size: 10px;
+  }
+
+  .request-tabs button span {
+    display: block;
+    width: fit-content;
+    margin: 4px auto 0;
+  }
+
+  .request-card {
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .request-skills {
+    gap: 5px;
+  }
+
+  .request-skills span {
+    font-size: 10px;
+    padding: 5px 7px;
+  }
+
+  .request-actions button {
+    font-size: 11px;
+  }
+}

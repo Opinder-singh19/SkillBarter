@@ -1,0 +1,445 @@
+
+/* ======================================
+   GLOBAL RESET
+====================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ======================================
+   MAIN SIGNUP PAGE
+====================================== */
+
+.Sign-container {
+  min-height: 100vh;
+  width: 100%;
+  background: #171827;
+  color: #f5f5ff;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  padding: 25px 15px;
+  font-family: Georgia, serif;
+}
+
+/* ======================================
+   LOGO AND HEADING
+====================================== */
+
+.Start1 {
+  width: 100%;
+  max-width: 560px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.s-Logo {
+  width: 100px;
+  height: 65px;
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+
+.Start1 h2 {
+  font-size: 36px;
+  line-height: 1.2;
+  color: #f5f5ff;
+  margin-bottom: 5px;
+}
+
+.Start1 p {
+  font-size: 18px;
+  color: #e0e1ee;
+  line-height: 1.4;
+}
+
+/* ======================================
+   SIGNUP CARD
+====================================== */
+
+.Sign-div {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+
+  padding: 0 15px 25px;
+  margin: 0 auto;
+
+  background: #222437;
+  border: 1px solid #35374b;
+  border-radius: 22px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* ======================================
+   PROFILE ICON
+====================================== */
+
+.Sign-icon {
+  position: relative;
+  width: 85px;
+  height: 85px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 0 auto 5px;
+}
+
+.sign-u {
+  width: 75px;
+  height: 75px;
+
+  background: linear-gradient(to right, #6a66f1, #a657f6);
+  color: white;
+
+  border-radius: 50%;
+  padding: 10px;
+}
+
+.sign-upload {
+  position: absolute;
+  right: -5px;
+  bottom: 5px;
+
+  padding: 3px;
+  color: white;
+  background: #292c42;
+
+  border: 2px solid #8b5cf6;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* ======================================
+   FORM
+====================================== */
+
+.Form {
+  width: 100%;
+}
+
+.Form form {
+  width: 100%;
+}
+
+/* ======================================
+   INPUT LABELS
+====================================== */
+
+.sign-label {
+  display: block;
+  width: 100%;
+
+  text-align: left;
+  padding-left: 14px;
+  margin: 12px 0 7px;
+
+  color: #e5e4f1;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* ======================================
+   INPUT CONTAINERS
+====================================== */
+
+.sign-uname,
+.sign-uemail,
+.sign-upass,
+.signnew-pass {
+  width: 100%;
+  min-height: 43px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 7px 14px;
+  margin-bottom: 4px;
+
+  background: #292c42;
+  border: 1px solid #454860;
+  border-radius: 25px;
+
+  transition: border-color 0.2s ease;
+}
+
+.sign-uname:focus-within,
+.sign-uemail:focus-within,
+.sign-upass:focus-within,
+.signnew-pass:focus-within {
+  border-color: #8b5cf6;
+}
+
+/* ======================================
+   INPUT FIELDS
+====================================== */
+
+.sign-input {
+  flex: 1;
+  min-width: 0;
+
+  border: none;
+  outline: none;
+  background: transparent;
+
+  color: white;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  text-align: left;
+}
+
+.sign-input::placeholder {
+  color: #a5a7bb;
+}
+
+/* ======================================
+   INPUT ICONS
+====================================== */
+
+.sign-icon {
+  flex-shrink: 0;
+  margin-left: 4px;
+  color: #a5a7bb;
+}
+
+/* ======================================
+   TERMS AND CONDITIONS
+====================================== */
+
+.sign-check {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 9px;
+
+  margin: 18px 0 5px;
+  padding: 0 7px;
+
+  color: #d0d1e0;
+  font-size: 14px;
+  line-height: 1.5;
+  cursor: pointer;
+  text-align: left;
+}
+
+.sign-check1 {
+  flex-shrink: 0;
+  width: 17px;
+  height: 17px;
+  margin: 0;
+
+  accent-color: #8b5cf6;
+  cursor: pointer;
+}
+
+/* ======================================
+   ERROR / SUCCESS MESSAGE
+====================================== */
+
+.signup-message {
+  color: #ff8585;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 12px;
+}
+
+/* ======================================
+   CREATE ACCOUNT BUTTON
+====================================== */
+
+.sign-btn {
+  width: 100%;
+  min-height: 45px;
+
+  margin-top: 20px;
+  border: none;
+  border-radius: 25px;
+
+  background: linear-gradient(to right, #6a66f1, #a657f6);
+  color: white;
+
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.sign-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(140, 85, 246, 0.3);
+}
+
+.sign-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ======================================
+   SOCIAL DIVIDER
+====================================== */
+
+.sign-extra {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  margin: 25px 0 15px;
+}
+
+.sign-extra hr {
+  flex: 1;
+  height: 1px;
+  border: none;
+  background: #454860;
+}
+
+.sign-extra span {
+  color: #a5a7bb;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+/* ======================================
+   SOCIAL BUTTONS
+====================================== */
+
+.sign {
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.sign-social-btn {
+  flex: 1;
+  max-width: 195px;
+  min-height: 43px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  background: #292c42;
+  color: #f5f5ff;
+
+  border: 1px solid #454860;
+  border-radius: 25px;
+
+  font-size: 15px;
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.sign-social-btn:hover {
+  border-color: #8b5cf6;
+  background: #32354d;
+}
+
+/* ======================================
+   LOGIN FOOTER
+====================================== */
+
+.sign-last {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+
+  margin-top: 25px;
+
+  color: #f5f5ff;
+  font-size: 16px;
+  text-align: center;
+}
+
+.sign-last a {
+  color: #a657f6;
+  text-decoration: underline;
+}
+
+/* ======================================
+   RESPONSIVE DESIGN
+====================================== */
+
+@media (max-width: 600px) {
+
+  .Sign-container {
+    justify-content: flex-start;
+    padding: 20px 12px;
+  }
+
+  .Start1 h2 {
+    font-size: 29px;
+  }
+
+  .Start1 p {
+    font-size: 15px;
+  }
+
+  .Sign-div {
+    padding: 0 13px 22px;
+    border-radius: 17px;
+  }
+
+  .sign-label {
+    font-size: 15px;
+  }
+
+  .sign-check {
+    font-size: 12px;
+  }
+
+  .sign-extra span {
+    font-size: 14px;
+  }
+
+  .sign-social-btn {
+    font-size: 13px;
+    gap: 5px;
+  }
+
+  .sign-last {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 380px) {
+
+  .sign {
+    gap: 8px;
+  }
+
+  .sign-social-btn {
+    font-size: 12px;
+  }
+
+  .Start1 h2 {
+    font-size: 26px;
+  }
+}

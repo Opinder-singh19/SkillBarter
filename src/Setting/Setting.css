@@ -1,0 +1,568 @@
+
+/* =========================
+   GLOBAL SETTINGS
+========================= */
+
+.setting-container {
+  min-height: 100vh;
+  background: #f8f9ff;
+  color: #25263a;
+  font-family: Arial, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* =========================
+   TOP NAVBAR
+========================= */
+
+.setting-navbar {
+  height: 48px;
+  background: white;
+  border-bottom: 1px solid #eceef5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 25px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.setting-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.setting-logo {
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  background: linear-gradient(to right, #6864f2, #a657f6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.setting-brand h3 {
+  color: #8652f6;
+  font-size: 14px;
+}
+
+.setting-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: #77798a;
+}
+
+.setting-nav-right > a:not(.setting-user) {
+  text-decoration: none;
+  color: #77798a;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.setting-nav-right > a:hover {
+  color: #8652f6;
+}
+
+.setting-nav-icon {
+  position: relative;
+  display: flex;
+  color: #77798a;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.setting-dot {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  background: #f04455;
+  border-radius: 50%;
+  top: -2px;
+  right: -2px;
+}
+
+.setting-user {
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  background: linear-gradient(to right, #6864f2, #a657f6);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+/* =========================
+   MAIN LAYOUT
+========================= */
+
+.setting-layout {
+  display: flex;
+  min-height: calc(100vh - 48px);
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.setting-sidebar {
+  width: 180px;
+  flex-shrink: 0;
+  background: white;
+  border-right: 1px solid #eceef5;
+  padding: 12px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.setting-menu {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 12px;
+  border-radius: 11px;
+  color: #747687;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.setting-menu:hover {
+  background: #f3efff;
+  color: #8055f5;
+}
+
+.setting-menu.active {
+  background: linear-gradient(to right, #6864f2, #a64ef5);
+  color: white;
+  box-shadow: 0 5px 12px #a657f640;
+}
+
+/* =========================
+   SETTINGS MAIN CONTENT
+========================= */
+
+.setting-main {
+  flex: 1;
+  min-width: 0;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 24px 25px 35px;
+}
+
+.setting-heading {
+  margin-bottom: 23px;
+}
+
+.setting-heading h1 {
+  font-size: 21px;
+  margin-bottom: 7px;
+}
+
+.setting-heading p {
+  color: #858797;
+  font-size: 12px;
+}
+
+/* =========================
+   SETTINGS CARDS
+========================= */
+
+.setting-card {
+  background: white;
+  border: 1px solid #eff0f6;
+  border-radius: 13px;
+  box-shadow: 0 5px 10px #25254512;
+  margin-bottom: 17px;
+  overflow: hidden;
+}
+
+/* Card header */
+
+.setting-card-header {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 16px;
+  border-bottom: 1px solid #eceef5;
+}
+
+.setting-card-header h3 {
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.setting-card-header p {
+  font-size: 11px;
+  color: #77798a;
+}
+
+/* Header icons */
+
+.setting-card-icon {
+  width: 29px;
+  height: 29px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.purple-icon {
+  background: linear-gradient(to right, #6864f2, #a657f6);
+}
+
+.orange-icon {
+  background: #ff8a00;
+}
+
+.green-icon {
+  background: #00bf72;
+}
+
+.pink-icon {
+  background: linear-gradient(to right, #a657f6, #e53db5);
+}
+
+/* =========================
+   FORM
+========================= */
+
+.setting-form {
+  padding: 17px;
+}
+
+.setting-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 14px;
+}
+
+.setting-field label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #303246;
+}
+
+.setting-field input,
+.setting-field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  background: #f6f9fc;
+  border: 1px solid #e8edf8;
+  border-radius: 11px;
+  outline: none;
+  color: #303246;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  transition: 0.2s;
+}
+
+.setting-field input {
+  height: 36px;
+}
+
+.setting-field textarea {
+  height: 86px;
+  resize: vertical;
+}
+
+.setting-field input:focus,
+.setting-field textarea:focus {
+  border-color: #8a61f5;
+  box-shadow: 0 0 0 3px #8a61f51a;
+}
+
+.setting-field input::placeholder,
+.setting-field textarea::placeholder {
+  color: #999baa;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.setting-save-btn,
+.setting-password-btn {
+  padding: 10px 17px;
+  border: none;
+  border-radius: 11px;
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.setting-save-btn {
+  background: linear-gradient(to right, #6864f2, #a657f6);
+}
+
+.setting-password-btn {
+  background: #ff8500;
+}
+
+.setting-save-btn:hover,
+.setting-password-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.setting-success {
+  color: #00a86b;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.setting-feedback {
+  color: #e05252;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+/* =========================
+   NOTIFICATION & APPEARANCE
+========================= */
+
+.setting-options {
+  padding: 7px 16px;
+}
+
+.setting-option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 11px 0;
+}
+
+.setting-option h4 {
+  font-size: 11px;
+  margin-bottom: 4px;
+  color: #303246;
+}
+
+.setting-option p {
+  color: #77798a;
+  font-size: 11px;
+}
+
+/* Toggle switch */
+
+.setting-switch {
+  width: 35px;
+  height: 18px;
+  border: none;
+  border-radius: 20px;
+  background: #cfd3dc;
+  padding: 2px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: 0.3s;
+}
+
+.setting-switch span {
+  width: 14px;
+  height: 14px;
+  background: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.setting-switch.on {
+  background: #6965f4;
+}
+
+.setting-switch.on span {
+  transform: translateX(17px);
+}
+
+/* =========================
+   DARK MODE
+========================= */
+
+.setting-container.dark-theme {
+  background: #171827;
+  color: #f5f5ff;
+}
+
+.dark-theme .setting-navbar,
+.dark-theme .setting-sidebar,
+.dark-theme .setting-card {
+  background: #222437;
+  border-color: #35374b;
+}
+
+.dark-theme .setting-heading h1,
+.dark-theme .setting-card-header h3,
+.dark-theme .setting-field label,
+.dark-theme .setting-option h4 {
+  color: #f5f5ff;
+}
+
+.dark-theme .setting-card-header,
+.dark-theme .setting-card {
+  border-color: #35374b;
+}
+
+.dark-theme .setting-field input,
+.dark-theme .setting-field textarea {
+  background: #303349;
+  border-color: #454860;
+  color: white;
+}
+
+.dark-theme .setting-menu {
+  color: #c4c5d5;
+}
+
+.dark-theme .setting-menu.active {
+  color: white;
+}
+
+.dark-theme .setting-nav-right > a:not(.setting-user) {
+  color: #c4c5d5;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 700px) {
+
+  .setting-navbar {
+    padding: 0 12px;
+  }
+
+  .setting-nav-right {
+    gap: 12px;
+  }
+
+  .setting-nav-right > a:not(.setting-user) {
+    display: none;
+  }
+
+  .setting-layout {
+    flex-direction: column;
+  }
+
+  .setting-sidebar {
+    width: 100%;
+    flex-direction: row;
+    overflow-x: auto;
+    padding: 9px;
+  }
+
+  .setting-menu {
+    flex-shrink: 0;
+  }
+
+  .setting-main {
+    width: 100%;
+    padding: 20px 13px;
+  }
+}
+
+@media (max-width: 400px) {
+
+  .setting-brand h3 {
+    font-size: 12px;
+  }
+
+  .setting-card-header {
+    padding: 12px;
+  }
+
+  .setting-form {
+    padding: 13px;
+  }
+
+  .setting-options {
+    padding: 7px 12px;
+  }
+}
+
+/* =====================================
+   ADDITIONAL SETTINGS STYLES
+===================================== */
+
+.setting-logout {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #eceef5;
+  border-radius: 50%;
+  background: white;
+  color: #77798a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.setting-logout:hover {
+  background: #fff0f0;
+  color: #e04455;
+}
+
+.setting-save-btn:disabled,
+.setting-password-btn:disabled,
+.setting-switch:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.setting-loading {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f8f9ff;
+  color: #8652f6;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.dark-theme .setting-logout {
+  background: #303349;
+  border-color: #454860;
+  color: #f5f5ff;
+}
+
+.dark-theme .setting-field input,
+.dark-theme .setting-field textarea {
+  color: #fff;
+}
+
+.dark-theme .setting-option p,
+.dark-theme .setting-card-header p,
+.dark-theme .setting-heading p {
+  color: #b5b7ca;
+}
+
+.dark-theme .setting-options {
+  color: #f5f5ff;
+}
+
+.dark-theme .setting-success {
+  color: #55d99a;
+}
+
+.dark-theme .setting-feedback {
+  color: #ff8585;
+}
