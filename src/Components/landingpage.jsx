@@ -2,6 +2,7 @@
 import './landing.css';
 import { Link } from 'react-router-dom';
 import logo from "../assets/logo.png";
+
 import {
   ArrowRight,
   Users,
@@ -13,7 +14,9 @@ import {
 
 function LandingPage() {
   return (
-    <div>
+    <div className="landing-page">
+
+      {/* NAVBAR */}
       <nav className="top-bar">
         <div className="content">
           <div className="Logo">
@@ -25,14 +28,20 @@ function LandingPage() {
 
         <ul className="icons">
           <li>
-            <Link to="/login" className="Lg">Login</Link>
+            <Link to="/login" className="Lg">
+              Login
+            </Link>
           </li>
+
           <li>
-            <Link to="/signup" className="sgup">Sign Up</Link>
+            <Link to="/signup" className="sgup">
+              Sign Up
+            </Link>
           </li>
         </ul>
       </nav>
 
+      {/* HERO SECTION */}
       <div className="Main-C">
         <div className="main-t">
           <h1 className="heading">
@@ -59,6 +68,7 @@ function LandingPage() {
           <h3 className="explore">Explore Skills</h3>
         </div>
 
+        {/* STATS */}
         <div className="stats">
           <div className="stat-box">
             <h1>10K+</h1>
@@ -77,6 +87,7 @@ function LandingPage() {
         </div>
       </div>
 
+      {/* WHY CHOOSE SECTION */}
       <div className="down-thing">
         <div className="lower-t">
           <h1>Why Choose SkillBarter?</h1>
@@ -90,10 +101,16 @@ function LandingPage() {
         </div>
       </div>
 
+      {/* FEATURE CARDS */}
       <div className="three-box">
+
         <div className="users">
           <Users className="l-icons" size={35} />
-          <h3 className="l-head">Smart Skill Matching</h3>
+
+          <h3 className="l-head">
+            Smart Skill Matching
+          </h3>
+
           <p className="l-para">
             Our AI-powered algorithm connects you with users whose skills
             match your learning goals.
@@ -102,7 +119,11 @@ function LandingPage() {
 
         <div className="secure">
           <Shield className="l-icons" size={35} />
-          <h3 className="l-head">Secure Requests</h3>
+
+          <h3 className="l-head">
+            Secure Requests
+          </h3>
+
           <p className="l-para">
             Built-in verification system ensures safe and reliable skill
             exchanges.
@@ -111,17 +132,27 @@ function LandingPage() {
 
         <div className="trending">
           <TrendingUp className="l-icons" size={35} />
-          <h3 className="l-head">Community Learning</h3>
+
+          <h3 className="l-head">
+            Community Learning
+          </h3>
+
           <p className="l-para">
             Join a thriving community of learners and teachers helping
             each other grow.
           </p>
         </div>
+
       </div>
 
+      {/* TESTIMONIAL SECTION */}
       <div className="user-sec">
+
         <div className="user-head">
-          <h1 className="user-h">What Our Users Say</h1>
+          <h1 className="user-h">
+            What Our Users Say
+          </h1>
+
           <p>
             Real stories from real people who've transformed their careers
             through skill exchange.
@@ -129,6 +160,7 @@ function LandingPage() {
         </div>
 
         <div className="users-card">
+
           <div className="opinder">
             <div className="star">
               {[1, 2, 3, 4, 5].map(star => (
@@ -148,6 +180,7 @@ function LandingPage() {
 
             <div className="u-Profile">
               <User className="lower-icon" size={35} />
+
               <div className="u-name">
                 <h3>Opinder Singh</h3>
                 <p>MERN Developer</p>
@@ -174,6 +207,7 @@ function LandingPage() {
 
             <div className="u-Profile">
               <User className="lower-icon" size={35} />
+
               <div className="u-name">
                 <h3>Shubhdeep Lotra</h3>
                 <p>Java Developer</p>
@@ -200,15 +234,18 @@ function LandingPage() {
 
             <div className="u-Profile">
               <User className="lower-icon" size={35} />
+
               <div className="u-name">
                 <h3>Himanshu</h3>
                 <p>Cyber Security</p>
               </div>
             </div>
           </div>
+
         </div>
       </div>
 
+      {/* LAST CALL TO ACTION */}
       <div className="Last">
         <div>
           <h1 className="L-heading">
@@ -231,11 +268,16 @@ function LandingPage() {
         </div>
       </div>
 
+      {/* FOOTER */}
       <div className="Footer">
+
         <div className="ok">
           <div className="f-logo">
             <img src={logo} alt="SkillBarter" />
-            <h3 className="footer-h3">SkillBarter</h3>
+
+            <h3 className="footer-h3">
+              SkillBarter
+            </h3>
           </div>
 
           <p className="footer-para">
@@ -255,7 +297,9 @@ function LandingPage() {
         <p className="footer-para">
           © 2026 SkillBarter. All rights reserved
         </p>
+
       </div>
+
     </div>
   );
 }
