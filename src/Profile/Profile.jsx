@@ -1,6 +1,7 @@
 
 import { useState, useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
+import API_BASE_URL from "../api";
 
 import {
   LayoutDashboard,
@@ -101,7 +102,7 @@ function Profile() {
         }
 
         const response = await fetch(
-          "http://localhost:5001/api/auth/me",
+          `${API_BASE_URL}/api/auth/me`,
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -241,7 +242,7 @@ function Profile() {
       };
 
       const response = await fetch(
-        "http://localhost:5001/api/auth/me",
+        `${API_BASE_URL}/api/auth/me`,
         {
           method: "PUT",
           headers: {

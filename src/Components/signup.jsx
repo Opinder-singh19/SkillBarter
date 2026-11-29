@@ -6,6 +6,7 @@ import { FcGoogle } from "react-icons/fc";
 import { FaGithub } from "react-icons/fa";
 import "./sign.css";
 import logo from "../assets/logo.png";
+import API_BASE_URL from "../api";
 
 function Signup() {
   const navigate = useNavigate();
@@ -48,7 +49,7 @@ function Signup() {
 
     try {
       const response = await fetch(
-        "http://localhost:5001/api/auth/signup",
+         `${API_BASE_URL}/api/auth/signup`,
         {
           method: "POST",
           headers: {

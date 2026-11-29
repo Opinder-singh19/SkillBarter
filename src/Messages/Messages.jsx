@@ -1,6 +1,7 @@
 
 import { useState, useEffect, useCallback } from "react";
 import { NavLink, useNavigate } from "react-router-dom";
+import API_BASE_URL from "../api";
 
 import {
   LayoutDashboard,
@@ -147,7 +148,7 @@ function Messages() {
       }
 
       const response = await fetch(
-        "http://localhost:5001/api/messages/conversations",
+      `${API_BASE_URL}/api/messages/conversations`,
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -240,7 +241,7 @@ function Messages() {
         if (!token) return;
 
         const response = await fetch(
-          `http://localhost:5001/api/messages/${activeChat}`,
+         `${API_BASE_URL}/api/messages/${activeChat}`,
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -316,7 +317,7 @@ function Messages() {
       if (!token) return;
 
       const response = await fetch(
-        `http://localhost:5001/api/messages/${activeChat}`,
+        `${API_BASE_URL}/api/messages/${activeChat}`,
         {
           method: "POST",
           headers: {

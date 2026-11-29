@@ -1,6 +1,7 @@
 
 import { useState, useEffect, useCallback } from "react";
 import { NavLink, useNavigate } from "react-router-dom";
+import API_BASE_URL from "../api";
 
 import {
   LayoutDashboard,
@@ -109,7 +110,7 @@ function MyRequest() {
       }
 
       const response = await fetch(
-        "http://localhost:5001/api/requests",
+       `${API_BASE_URL}/api/requests`,
         {
           method: "GET",
           headers: {
@@ -167,7 +168,7 @@ function MyRequest() {
       }
 
       const response = await fetch(
-        `http://localhost:5001/api/requests/${requestId}/status`,
+    `${API_BASE_URL}/api/requests/${requestId}/status`,
         {
           method: "PATCH",
           headers: {

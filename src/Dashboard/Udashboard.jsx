@@ -1,6 +1,7 @@
 
 import { useState, useEffect } from "react";
 import { NavLink, useNavigate } from "react-router-dom";
+import API_BASE_URL from "../api";
 
 import "./Udash.css";
 import logo from "../assets/logo.png";
@@ -80,12 +81,12 @@ function Dashboard() {
 
         // Fetch logged-in user and dashboard statistics
         const [userResponse, statsResponse] = await Promise.all([
-          fetch("http://localhost:5001/api/auth/me", {
+        fetch(`${API_BASE_URL}/api/auth/me`, {
             method: "GET",
             headers,
           }),
 
-          fetch("http://localhost:5001/api/requests/dashboard/stats", {
+         fetch(`${API_BASE_URL}/api/requests/dashboard/stats`, {
             method: "GET",
             headers,
             cache: "no-store",

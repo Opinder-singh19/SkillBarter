@@ -1,6 +1,7 @@
 
 import { useState, useEffect } from "react";
 import { NavLink, useNavigate } from "react-router-dom";
+import API_BASE_URL from "../api";
 
 import {
   Search,
@@ -115,7 +116,7 @@ function Discover() {
 
         // Fetch all users
         const response = await fetch(
-          "http://localhost:5001/api/users",
+          `${API_BASE_URL}/api/users`,
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -296,7 +297,7 @@ function Discover() {
 
     try {
       const response = await fetch(
-        "http://localhost:5001/api/requests",
+        `${API_BASE_URL}/api/requests`,
         {
           method: "POST",
           headers: {

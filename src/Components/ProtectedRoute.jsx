@@ -1,6 +1,7 @@
 
 import { useEffect, useState } from "react";
 import { Navigate, Outlet } from "react-router-dom";
+import API_BASE_URL from "../api";
 
 function ProtectedRoute() {
   const [isAuthenticated, setIsAuthenticated] = useState(null);
@@ -18,7 +19,7 @@ function ProtectedRoute() {
 
       try {
         const response = await fetch(
-          "http://localhost:5001/api/auth/me",
+         `${API_BASE_URL}/api/auth/me`,
           {
             method: "GET",
             headers: {
