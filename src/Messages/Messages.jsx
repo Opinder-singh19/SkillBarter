@@ -221,79 +221,98 @@ function Messages() {
 
   // =====================================
   // FETCH MESSAGES WITH SELECTED USER
+  // AUTO-REFRESH EVERY 3 SECONDS
   // =====================================
 
   useEffect(() => {
     if (!activeChat) {
       setMessages([]);
+      setLoadingMessages(false);
       return;
     }
 
     let isCurrent = true;
+    let isFirstLoad = true;
+    let requestInProgress = false;
 
     const loadMessages = async () => {
+      // Prevent overlapping requests if the server is slow.
+      if (requestInProgress) return;
+      requestInProgress = true;
+
       try {
-        setLoadingMessages(true);
-        setError("");
+        if (isFirstLoad) {
+          setLoadingMessages(true);
+          setError("");
+        }
 
-        const token = getToken();
+        const token = localStorage.getItem("token");
 
-        if (!token) return;
+        if (!token) {
+          navigate("/login", { replace: true });
+          return;
+        }
 
         const response = await fetch(
-         `${API_BASE_URL}/api/messages/${activeChat}`,
+          `${API_BASE_URL}/api/messages/${activeChat}`,
           {
+            method: "GET",
             headers: {
               Authorization: `Bearer ${token}`,
             },
+            cache: "no-store",
           }
         );
 
         const data = await response.json();
 
         if (!response.ok) {
-          if (response.status === 401) {
+          if (response.status === 401 || response.status === 403) {
             localStorage.removeItem("token");
             localStorage.removeItem("user");
-
             navigate("/login", { replace: true });
             return;
           }
 
-          throw new Error(
-            data.message || "Unable to load messages"
-          );
+          throw new Error(data.message || "Unable to load messages");
         }
 
         if (isCurrent) {
-          setMessages(data.messages || []);
+          setMessages(Array.isArray(data.messages) ? data.messages : []);
 
-          // Reset unread count for selected conversation
+          // Reset unread count for the currently selected conversation.
           setChats((previous) =>
             previous.map((chat) =>
-              chat.id === activeChat
-                ? { ...chat, unread: 0 }
-                : chat
+              chat.id === activeChat ? { ...chat, unread: 0 } : chat
             )
           );
         }
       } catch (error) {
         console.error("Fetch messages error:", error);
 
-        if (isCurrent) {
+        // Don't replace the chat with a polling error after initial load.
+        if (isCurrent && isFirstLoad) {
           setError(error.message || "Unable to load messages");
         }
       } finally {
-        if (isCurrent) {
+        requestInProgress = false;
+
+        if (isCurrent && isFirstLoad) {
           setLoadingMessages(false);
+          isFirstLoad = false;
         }
       }
     };
 
+    // Fetch immediately when a conversation is selected.
     loadMessages();
+
+    // Then check for new messages every 3 seconds.
+    const intervalId = setInterval(loadMessages, 3000);
 
     return () => {
       isCurrent = false;
+      clearInterval(intervalId);
     };
   }, [activeChat, navigate]);
 
